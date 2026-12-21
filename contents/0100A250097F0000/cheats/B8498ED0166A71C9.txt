@@ -4,38 +4,6 @@
 680F0000 44340000 44A00000
 780F0000 00000008
 640F0000 00000000 3F800000
-扩张
-9B4E43650501A4D4.txt
-5 KB
-
-2
-
-2
-October 1, 2023
-
-MasaGratoR — 10/01/2023 7:02 AM
-EA 体育 FC 24
-TID: 0100BDB01A0E6000
-BID: 6B6D4D60E3187FFC (1.0.0)
-
-[SWITCH] 塞尔达传说：TOTK ||寻找解决方案，...
-
-
-1
-
-1
-August 1, 2023
-
-Hazerou - Sephirothic Erista — 08/01/2023 1:12 AM
-现在有更多图形选项。
-
-
-BPM：每分钟子弹数 v0.1
-TID: 0100040016EE2000
-BID: 331E3DFBDF650226
-
-
-文本文件中包含：
 
 [60帧与垂直同步（关闭）]
 580F0000 06225460
@@ -43,25 +11,6 @@ BID: 331E3DFBDF650226
 580F1000 000000A0
 780F0000 00000F14
 640F0000 00000000 00000001
-扩张
-331E3DFBDF650226.txt
-14 KB
-YouTube
-Hazerou
-
-[12:17 AM]
-https://github.com/ChanseyIsTheBest/NX-60FPS-RES-GFX-Cheats/blob/main/titles/010051C0134F8000/cheats/74DF3AF3FBAC1564.txt
-
-DAVY'SGAMING — 09/05/2023 12:21 AM
-Made some changes to the old one thanks to something @Hazerou - Sephirothic Erista showed me so now the 60fps code contains vsync off and build in 60 fps cutscenes i tested on my stream today and no crash on the cutscenes well the changed i made where like few min ago but tested also and every works 100%
-
-1
-
-1
-September 9, 2023
-
-DAVY'SGAMING — 09/09/2023 1:41 AM
-Dead by daylight nintendo switch 60 帧金手指+res 和一些其他设置最低 380 分辨率给我一个坚实的 60 帧享受
 
 [60帧]
 580F0000 08475C00
@@ -69,24 +18,6 @@ Dead by daylight nintendo switch 60 帧金手指+res 和一些其他设置最低
 580F1000 00000078
 780F0000 00000F14
 640F0000 00000000 00000001
-扩张
-E64099A8449C88F0.txt
-4 KB
-
-1
-
-Hazerou - Sephirothic Erista — Yesterday at 5:53 PM
-@Tetsuo9999 
-
-我找不到该问题的正确分辨率代码。
-
-
-YS X -NORDICS- v1.0.2（日本）
-TID: 0100CC401A16C000
-BID: 14026324C6864D20
-
-
-文本文件中包含：
 
 [60 帧游戏+30 帧过场动画 v1]
 14050000 00749A3C 00000000
@@ -106,77 +37,8 @@ BID: 14026324C6864D20
 780F0000 00000020
 640F0000 00000000 40000000
 
-2
-
-ChanseyTurkey - Ping me for help — 10/07/2023 1:32 PM
-@SushiiZ @Jessica 新皮克敏代码
-
-3
-
-Hazerou - Sephirothic Erista — 10/07/2023 1:52 PM
-
-异度神剑 3 v2.1.1
-TID: 010074F013262000
-BID: 0AE74B263D8AC3CF
-
-[SWITCH] 皮克敏 2 60 帧+过场动画修复金手指展示 #pikmin #sw...
-
-
-4
-
-3
-
-1
-
-1
-
-ChanseyTurkey - Ping me for help — 09/13/2023 2:29 PM
-
-September 14, 2023
-
-OldManKain — 09/14/2023 1:44 AM
-更新
-口袋妖怪 S/V v2.0.1 60 帧 by theboy181/OldManKain
-紫色 TID: 01008F6008C5E000 BID: B4CAFC49EF25A6D5
-猩红色 TID: 0100A3D008C5C000 BID: 5E6184BF537537E9
-
 [60帧2.0.1]
 04090000 02A92548 52800014
- （已编辑）
-
-2
-
-2
-
-ChanseyTurkey - Ping me for help — 09/14/2023 3:10 AM
-我感谢您为金手指所做的所有努力。这些最近的金手指已经添加到数据库中 
-
-@ChanseyTurkey - 向我寻求帮助
-我感谢您为金手指所做的所有努力。这些最近的金手指已经添加到数据库中 
-
-OldManKain — 09/14/2023 5:00 AM
-我忘记把它改成新地址开启了，现在已经修好了。（已编辑）
-
-ChanseyTurkey - Ping me for help — 09/14/2023 1:05 PM
-我需要解决这个问题，这是一个提醒
-
-@ChanseyTurkey - 向我寻求帮助
-我需要解决这个问题，这是一个提醒
-
-OldManKain — 09/14/2023 2:22 PM
-抱歉，我被 DM 轰炸并请求 XB3 /S/V 的 mods/金手指更新，我忘记从记事本中复制地址。（已编辑）
-September 15, 2023
-
-Hazerou - 萨菲罗斯埃里斯塔
-
-We won the battle Pikmin 2 v1.0.0 TID: 0100D680194B2000 BID: B23A43495191E7AD [60 FPS Gameplay + 30 FPS Cutscene v1] 14060000 00C13080 00000049 580F0000 00C0B4B0 780F0000 00000028 640F0000 00000000 00000001 580F0000 00C07040 780F0000 000000E0 640F0000 00000000 3C888889 780F0000 00000020 640F0000 00000000 3F800000 20000000 14050000 00C13080 00000049 580F0000 00C0B4B0 780F0000 00000028 640F0000 00000000 00000002 580F0000 00C07040 780F0000 000000E0 640F0000 00000000 3D088889 780F0000 00000020 640F0000 00000000 40000000 20000000  [30 FPS] 580F0000 00C0B4B0 780F0000 00000028 640F0000 00000000 00000002 580F0000 00C07040 780F0000 000000E0 640F0000 00000000 3D088889 780F0000 00000020 640F0000 00000000 40000000 https://youtu.be/iDJYjg8CE9Y?si=XqPH6jm7R_SHwpEQ (edited)
-
-Hazerou - Sephirothic Erista — 09/15/2023 2:15 PM
-更新：60 帧现在是开启 v2。我以为有仅一个过场动画检查值（抱歉，我并没有真正玩/测试游戏）。 v2 应该工作得更加一致。
-
-皮克敏2 v1.0.0
-TID: 0100D680194B2000
-BID: B23A43495191E7AD
 
 [60 帧游戏+30 帧过场动画 v2]
 14030000 00C18080 00000049
@@ -202,82 +64,16 @@ BID: B23A43495191E7AD
 20000000
 20000000
 
-@ChanseyTurkey - Ping me for help @Furanko-Kenji @ugandisanguan @Muffin @inspectah @Jessica Pikmin 4 v1.0.1 TID: 0100B7C00933A000 BID: 3C8B5AEAA796F844 Included in the text file; [30 FPS / 60 FPS Gameplay + 30 FPS Cutscene v1] [Upscale Quality] [Enable / Disable Dynamic Resolution] [Dynamic Resolution Target FPS] [RRS] [Max Quality Override To Highest] [Perf Limits on Devices with Battery] [Image Sharpening] [Forward Shading] & [Deferred Shading] [New Film Tone Mapper] [Use TAAU] [Vignette] [Distortion Effects] [Foggy Scene] [Motion Blur] [Film Grain] [CHROM AB] [Lens Flare] [Sky Lighting Quality] [Adaptive Exposure] [View Distance Scale] [DOF] [Anisotropic Filtering] [Anti-Aliasing (FXAA, TAA & MSAA] [Shadow] [Shadow Distance] [SSAO] [Bloom] [SSR] [SSS] [SSS Scale] <= NEW! [SSGI] <= NEW! [Refraction] [Light Function Quality] Note; Game is using Double Buffering. If using 60 FPS, use it with [Enable DRS] + [Dynamic Resolution Target 60 FPS]. ===== [Upscale Quality] Is also known as Graphics Texture Filtering and it's noticeable (more usable) when using lower RRS + AA OFF, + AA Very Low or + AA Low. Type-0: Nearest filtering  Type-1: Simple Bilinear  Type-2: Directional blur with unsharp mask upsample. (default)  Type-3: 5-tap Catmull-Rom bicubic, approximating Lanczos 2.  Type-4: 13-tap Lanczos 3.  Type-5: 36-tap Gaussian-filtered unsharp mask (very expensive, but good for extreme upsampling) ===== [RRS] is Render Resolution Scale and it disables Dynamic Resolution Function. Please use; Handheld RRS for Handheld Mode. Docked RRS for Docked Mode. Don't activate them at the same time! [SSR] Is Screen Space Reflection. [SSS] Is Subsurface Scattering. [SSGI] Is Screen Space Global Illumination. Some GFX Codes has no Function/Effect to the Game.
-
-ChanseyTurkey - Ping me for help — 09/17/2023 12:58 PM
-60 是否有双倍动画速度和双倍速度计时器等计时问题？
-
-@ChanseyTurkey - 向我寻求帮助
-60 是否有双倍动画速度和双倍速度计时器等计时问题？
-
-Hazerou - Sephirothic Erista — 09/17/2023 12:59 PM
-没有测试太长时间，但过场动画时会出现仅。
-
-ChanseyTurkey - Ping me for help — 09/17/2023 2:54 PM
-我本来打算通过 aio 下载这个来测试，但我必须把金手指放上去哈哈......
-
-2
-September 18, 2023
-
-ChanseyTurkey - Ping me for help — 09/18/2023 12:25 PM
-现已添加 Pikmin 4，但没有加入 30 帧或 60 帧金手指部分，因为 60 帧部分存在错误并会导致问题。
-September 19, 2023
-
-Hazerou - Sephirothic Erista — 09/19/2023 9:40 PM
-我已经尽力了...
-
-
-真人快打1 v1.3.0
-TID: 01006560184E6000
-BID: A446D1E967710943
-
-
-60 帧由 Masagrator 提供：⁠ 帧率 - 金手指 -that-needs-fix⁠
-
-文本文件中包含：
-
 [升采样质量类型-0]
-580F0000 05B11838 
+580F0000 05B11838
 780F0000 00000064
 680F0000 00000000 00000000
-
-[升采样质量类型-1]
-扩张
-A446D1E967710943.txt
-15 KB
-
-7
-September 20, 2023
-
-Hazerou - 萨菲罗斯埃里斯塔
-
-I did my best... Mortal Kombat 1 v1.3.0 TID: 01006560184E6000 BID: A446D1E967710943 60 FPS by Masagrator here : ⁠fps-cheats-that-needs-fix⁠ Included in the text file; [Upscale Quality] [Minimize Stutters Use With DRS] <= NEW! [Enable / Disable Dynamic Resolution] [Dynamic Resolution Target FPS] [RRS] [Max Quality Override To Highest] [Perf Limits on Devices with Battery] [Image Sharpening] [New Film Tone Mapper] [Use TAAU] [Vignette] [Distortion Effects] [Foggy Scene] [Motion Blur] [Film Grain] [CHROM AB] [Lens Flare] [Sky Lighting Quality] [Adaptive Exposure] [View Distance Scale] [DOF] [Anisotropic Filtering] [Anti-Aliasing (FXAA, TAA & MSAA] [Shadow] [Shadow Distance] [SSAO] [Bloom] [SSR] [SSS] [SSS Scale] [SSGI] [Refraction] [Light Function Quality] [Material Quality] <= NEW! [Detail Mode] <= NEW! Note; Text file contains 133 Cheats. Switch only limits it to 127. So remove some Cheats you don't need.===== [Upscale Quality] Is also known as Graphics Texture Filtering and it's noticeable (more usable) when using lower RRS + AA OFF, + AA Very Low or + AA Low. Type-0: Nearest filtering  Type-1: Simple Bilinear  Type-2: Directional blur with unsharp mask upsample. (default)  Type-3: 5-tap Catmull-Rom bicubic, approximating Lanczos 2.  Type-4: 13-tap Lanczos 3.  Type-5: 36-tap Gaussian-filtered unsharp mask (very expensive, but good for extreme upsampling) ===== [RRS] is Render Resolution Scale and it disables Dynamic Resolution Function. Please use; Handheld RRS for Handheld Mode. Docked RRS for Docked Mode. Don't activate them at the same time! [SSR] Is Screen Space Reflection. [SSS] Is Subsurface Scattering. [SSGI] Is Screen Space Global Illumination. Some GFX Codes has no Function/Effect to the Game. (edited)
-
-Hazerou - Sephirothic Erista — 10/01/2023 3:27 PM
-嗯...我发现了很多有趣的东西，但它们在更改其值后甚至不起作用...我什至找到了一些可用于 Lockhart（Xbox Series S？）的仅的配置。
-所以，是的，经过所有搜索后，这个纹理加载是仅有用的......
-
-真人快打1 v1.3.0
-TID: 01006560184E6000
-BID: A446D1E967710943
 
 [30帧（默认）]
 580F0000 0CD40E00
 780F0000 00000008
 680F0000 403E0000 00000000
 04000000 07B9C1B0 2A1603E2
-
-1
-
-1
-October 6, 2023
-
-MasaGratoR — 10/06/2023 6:04 AM
-超级炸弹人 R 2
-TID: 0100B87017D94000
-BID: 579CE7DD110A448B (1.2.0)
-
-分辨率不会实时改变。应用金手指后开始新比赛时，您将看到更改后的分辨率仅。
 
 [默认尽快完全加载纹理（关闭）]
 580F0000 0B78E900
@@ -288,19 +84,6 @@ BID: 579CE7DD110A448B (1.2.0)
 580F0000 0B78E900
 780F0000 00000098
 680F0000 00000001 00000001
- （已编辑）
-
-1
-
-2
-
-1
-October 5, 2023
-
-MasaGratoR — 10/05/2023 12:47 PM
-EA 体育 FC 24
-TID: 0100BDB01A0E6000
-BID: E0A5A92EA4F37A3A (1.54.1d19)
 
 [战斗模式渲染分辨率100%]
 04000000 018518F8 D280A009
@@ -326,38 +109,6 @@ BID: E0A5A92EA4F37A3A (1.54.1d19)
 640F1000 00000000 00000540
 640F1000 00000000 000002F4
 
-1
-
-Hazerou - Sephirothic Erista — 10/06/2023 12:43 PM
-@ZΣЯӨ 
-
-现在只是基础知识。是的，使用低内存的手机进行多任务处理是很困难的。这花了我一个多小时，这比平时跑得不太好。
-
-
-太阳能灰 v1.06.0
-TID: 010083501AB36000
-BID: 0959D87753F9FED4
-
-
-文本文件中包含：
-
-[Breeze beta81a Detective Pikachu Returns 1.0.0 TID: 010007500F27C000 BID: A2A5ABEF988ABAA2]
-
-[2:43 AM]
-爆炸开启球 60 帧编年史。 动态分辨率帧时间设置为 16.66ms 并禁用垂直同步以获得更好的性能
-
-Hazerou - Sephirothic Erista — 10/07/2023 1:16 PM
-
-皮克敏 1 v1.1.0
-TID: 0100AA80194B0000
-BID: 3A8E744D8F65CDEA
-
-[1:23 PM]
-
-皮克敏2 v1.1.0
-TID: 0100D680194B2000
-BID: 9A257FAB83444214
-
 [60 帧游戏+30 帧过场动画+UI 速度修复 v3]
 14060000 01BA1A98 00000001
 08000000 01B42DB0 00000001 00000001
@@ -378,9 +129,6 @@ BID: 9A257FAB83444214
 780F0000 00000080
 640F0000 00000000 3D088889
 
-
-文本文件中包含：
-
 [掌机渲染分辨率50%（360p）]
 580F0000 052F70D8
 780F0000 00000064
@@ -389,60 +137,12 @@ BID: 9A257FAB83444214
 780F0000 00000064
 680F0000 42480000 42480000
 
-Xenoblades Chronicles 3 v2.1.1 TID: 010074F013262000 BID: 0AE74B263D8AC3CF [60 FPS Gameplay + 30 FPS Cutscene + UI Speed Fix v3] 14060000 01BA1A98 00000001 08000000 01B42DB0 00000001 00000001 580F0000 01BA1A90 780F0000 00000080 640F0000 00000000 3C888889 20000000 14060000 01BA1A98 00000000 08000000 01B42DB0 00000002 00000002 580F0000 01BA1A90 780F0000 00000080 640F0000 00000000 3D088889 20000000  [Default 30 FPS] 08000000 01B42DB0 00000002 00000002 580F0000 01BA1A90 780F0000 00000080 640F0000 00000000 3D088889 Included in the text file; [Handheld RRS 50% (360p)] [Handheld RRS 66.66% (480p)] [Handheld RRS 75% (544p)] [Handheld RRS 85% (616p)] [Default Handheld RRS 100% (720p)] [Docked RRS 66.66% (712p)] [Docked RRS 75% (816p)] [Docked RRS 83.33% (896p)] [Docked RRS 90% (976p)] [Default Docked RRS 100% (1080p)] [Disable RRS Lock (Re-Enable D.R.S.)] Same notes can be found here ⁠post-tested-cheats-here⁠ (edited)
-
-MasaGratoR — 10/07/2023 3:30 PM
-到目前为止，这与 60 帧金手指相同，但修复了挖掘丰富的以太矿床时解决崩溃问题的问题
-
-To be up to date, this is the same 60 FPS cheat, but with fix solving crashes when excavating rich ether deposits [60 FPS] 580F0000 01BA1A90 780F0000 00000080 11050000 01BA1A98 00000000 08000000 01B42DB0 00000001 00000001 640F0000 00000000 3C888889 20000000 11050000 01BA1A98 00000001 08000000 01B42DB0 00000002 00000002 640F0000 00000000 3D088889 20000000 04000000 01295300 F9400015 04000000 01295304 1E2E1001 04000000 01295308 1E27D002 04000000 0129530C 1E221821 04000000 01295310 BD0216A1 04000000 01295314 D65F03C0 04000000 00067370 9448B7E4 Fix by me. Game uses game speed target for ether stuff and changing it to anything lower than 1/30 causes segfault when it's too much ether to render. So I'm forcing game to read static 1/30 from code cave - because it's easier to update it for new small updates this way. You could make it more compact by redirecting to 1/30 in rodata (edited)
-
-Hazerou - Sephirothic Erista — 10/07/2023 3:51 PM
-是的，那更好。用这个代替。
-
-戴维游戏
-ofc 效果很好，不是 perf 60，但我觉得 @Hazerou - Sephirothic Erista 可能需要做出一个分辨率金手指我会尝试，但不太擅长哈哈
-
-DAVY'SGAMING — 10/07/2023 11:43 PM
-忘了我说的 oc 游戏在 60 帧下运行良好哈哈
-October 8, 2023
-
-Hazerou - Sephirothic Erista — 10/08/2023 3:01 PM
-@ZΣЯӨ 
-
-
-Gungrave G.O.R.E终极增强版 v1.0.1
-TID: 010088801B324000
-BID: A0E97BF4475FE385
-
-
-文本文件中包含：
-
 [60帧（改进）]
 580F0000 0D35D360
 580F1000 00000498
 580F1000 00000070
 780F0000 00000F14
 640F0000 00000000 00000001
-扩张
-9955E96CC5CED88F.txt
-4 KB
-
-6
-
-1
-October 10, 2023
-
-Hazerou - Sephirothic Erista — 10/10/2023 2:15 PM
-
-DNF 决斗 v1.5.0
-TID: 0100380017D3E000
-支票号码：03840C116AAD67BA
-
-
-游戏的上限已经是 60 帧。
-将其限制为 30 帧只会减慢游戏速度，是的，我已经做了 Masagrator 告诉我的技巧，但它仍然没有修复它 ⁠60- 帧率 - 金手指 -discussion⁠
-
-文本文件中包含：
 
 [抗锯齿：最大]
 580F0000 053298E0
@@ -460,57 +160,35 @@ TID: 0100380017D3E000
 780F0000 00000064
 680F0000 42C80000 42C80000
 
-[Breeze beta81a Dead by Daylight 7.3.0 TID: 01004C400CF96000 BID: 348F18A8850B1E15]
-
 [60帧+速度修复]
 580F0000 00C7CDD8
 580F1000 00000168
 780F0000 00000F24
 640F0000 00000000 00000001
 580F0000 00D7F2B8
-扩张
-14026324C6864D20.txt
-1 KB
-
-2
-
-1
-
-Hazerou - Sephirothic Erista — Yesterday at 11:15 PM
-我很高兴以前的版本 v01.32 与新版本具有相同的指针。节省了我很多时间。
-
-
-龙珠斗士Z v01.33
-TID: 0100A250097F0000
-BID: B8498ED0166A71C9
-
-
-游戏已经是 60 帧了。
-
-文本文件中包含：
 
 [默认升采样质量类型-1]
-580F0000 05B11838 
+580F0000 05B11838
 780F0000 00000064
 680F0000 00000001 00000001
 
 [升采样质量类型-2]
-580F0000 05B11838 
+580F0000 05B11838
 780F0000 00000064
 680F0000 00000002 00000002
 
 [升采样质量类型-3]
-580F0000 05B11838 
+580F0000 05B11838
 780F0000 00000064
 680F0000 00000003 00000003
 
 [升采样质量类型-4]
-580F0000 05B11838 
+580F0000 05B11838
 780F0000 00000064
 680F0000 00000004 00000004
 
 [升采样质量类型-5]
-580F0000 05B11838 
+580F0000 05B11838
 780F0000 00000064
 680F0000 00000005 00000005
 
@@ -1060,3 +738,8 @@ BID: B8498ED0166A71C9
 780F0000 00000064
 680F0000 00000004 00000004
 
+[网络收集 版权归作者]
+00000000 00000000 00000000
+
+[收集整理B站 hnayzdf]
+00000000 00000000 00000000
