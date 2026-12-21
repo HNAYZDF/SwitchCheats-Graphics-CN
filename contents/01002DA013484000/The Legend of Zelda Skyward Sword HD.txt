@@ -1,0 +1,5 @@
+作者：Hazerou
+
+能够通过 @xtatu 游戏速度代码来平衡速度，可以在这里找到：https://gbatemp.net/threads/cheat-codes-ams-and-sx-os-add-and-request.520293/page-2093#post-9554040
+
+需要将 Switch 放入底座再取出（或在掌机/底座模式间切换）才能应用分辨率修改，也可以使用 Reverse-NX-RT。

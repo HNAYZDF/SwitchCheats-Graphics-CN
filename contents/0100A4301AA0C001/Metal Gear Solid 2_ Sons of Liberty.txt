@@ -1,0 +1,4 @@
+作者：masagrator
+游戏速度与帧速率相关，因此如果帧速率下降，游戏速度就会减慢。
+建议对 60 帧使用.ips 版本的修改，而不是金手指，因为它强制三重缓冲，使帧速率下降不那么严重
+https://gbatemp.net/threads/metal-gear-solid-2-3-60-fps-patches.642085/

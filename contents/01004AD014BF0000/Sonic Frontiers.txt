@@ -1,0 +1,6 @@
+分辨率金手指 by Hazerou
+60 帧.ips 最初由 systemdev 创建，由 Hazerou 转换为金手指
+由senttrex1407使用ASM 金手指更新程序更新
+v1.3.0 由 OldManKain 和 Pip 更新
+v1.4.0 由 StevensND 更新
+v1.4.1 由 StevensND 更新+分辨率金手指由 masagrator 更新

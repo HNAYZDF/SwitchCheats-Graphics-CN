@@ -1,0 +1,10 @@
+作者：Hazerou, sds
+
+如果 Switch 无法处理 60 帧，帧率将直接下降到 30 个。
+
+文本文件中包含：
+
+整体分辨率金手指从 [360p] 到 [1080p]。
+|需要OC |
+
+https://youtube.com/shorts/yfoBi_dBa3Q

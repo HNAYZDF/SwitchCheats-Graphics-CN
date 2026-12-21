@@ -1,0 +1,5 @@
+作者：Hazerou
+
+- 在最大超频 1785/921/1600 下仍然存在使用 60 帧的帧丢失。
+
+https://www.youtube.com/watch?v=eo7RQYsWVG0

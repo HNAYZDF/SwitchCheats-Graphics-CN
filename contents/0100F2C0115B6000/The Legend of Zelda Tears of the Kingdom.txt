@@ -1,0 +1,14 @@
+20 帧、 30 帧和 60 帧由一些随机人，v0.4.2.4。
+https://gbatemp.net/download/loz-tears-of-the-kingdom-20fps-30fps-60fps-patch.37996/
+
+1.1.1、1.1.2、1.2.0 和 1.2.1 金手指 by Hazerou 的分辨率和饱和度
+1.1.2 通过masagrator调整动态分辨率时序
+
+1.1.0 bad1dea 分辨率金手指
+https://github.com/bad1dea/NXCheats/tree/main/The%20Legend%20of%20Zelda%20Tears%20of%20the%20Kingdom/The%20Legend%20of%20Zelda%20Tears%20of%20the%20Kingdom%20(US)/0100F2C0115B6000/cheats
+
+注意：
+60 帧模式会导致一些问题，例如如果 60 帧无法维护且过场动画不同步，游戏速度会变慢。
+
+60 帧通过 halop 转换。
+更新了由 Sildur 转换的帧率金手指。

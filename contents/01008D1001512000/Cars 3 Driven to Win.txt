@@ -1,0 +1,5 @@
+作者：Hazerou 
+
+当帧率无法处理 60 帧时，即使在 MAX OC+掌机模式下，帧率也会直接下降到 30。
+
+https://www.youtube.com/watch?v=FCIOTYbtUhk

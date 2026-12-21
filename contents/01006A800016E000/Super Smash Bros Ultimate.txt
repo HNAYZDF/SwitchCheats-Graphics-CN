@@ -1,0 +1,5 @@
+作者：Hazerou
+
+当游戏锁定在30 帧时，UI的速度确实明显变慢。但实际玩游戏时，游戏速度是正常的。 
+
+https://www.youtube.com/watch?v=YiPHIyfUjcA
