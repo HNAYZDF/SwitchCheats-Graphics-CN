@@ -66,7 +66,7 @@
 [13#-45# 讲师友谊最大讲完后]
 040E0000 0074CAA8 2A0903E8
 
-[鸣谢：@patjenova https://gbatemp.net/threads/cheat-codes-ams-and-sx-os-add-and-request.520293/post-9494090]
+[鸣谢：@patjenova https]
 20000000
 
 [原代码作者：ネオ•グランゾン]
