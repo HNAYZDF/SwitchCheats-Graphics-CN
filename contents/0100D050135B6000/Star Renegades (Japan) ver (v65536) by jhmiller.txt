@@ -1,3 +1,0 @@
-{请勿盗用或在其他网站转载这些金手指，仅在 GBAtemp 独家发布}
-
-添加了加速和月跳代码 <3；没有 Ty the Tasmanian Tiger 速通社区的帮助就无法完成。特别感谢 Discord 上的 Phoenix，他最初制作的 PC 修改器提供了帮助。

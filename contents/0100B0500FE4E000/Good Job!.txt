@@ -1,2 +1,0 @@
-作者：ChanseyIsTheBest
-注意：60 帧可能会出现一些物理问题

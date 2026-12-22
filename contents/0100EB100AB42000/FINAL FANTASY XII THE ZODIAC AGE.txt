@@ -1,3 +1,0 @@
-作者：masagrator
-
-恢复视场以匹配默认的 4:3 PS2 视场，而不是 Zodiac Age 中使用的狭窄 PS2 宽屏模式视场。

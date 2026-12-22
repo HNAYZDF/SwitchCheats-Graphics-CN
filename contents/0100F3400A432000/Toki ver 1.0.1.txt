@@ -1,4 +1,0 @@
-[From MAX-CHEATS.com by Lennux for TOKI Retrollector Edition]
-
-[无限生命数]
-011F0000 01428710 00000063

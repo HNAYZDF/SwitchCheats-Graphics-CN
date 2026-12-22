@@ -7,14 +7,14 @@ jsDelivr 备用线路 2: https://gcore.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Grap
 GitHub Pages: https://hnayzdf.github.io/SwitchCheats-Graphics-CN/
 
 单文件路径模板:
-contents/<TID>/cheats/<BID>.txt
+atmosphere/contents/<TID>/cheats/<BID>.txt
 
 示例:
-https://raw.githubusercontent.com/HNAYZDF/SwitchCheats-Graphics-CN/main/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
-https://cdn.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Graphics-CN@main/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
-https://fastly.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Graphics-CN@main/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
-https://gcore.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Graphics-CN@main/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
-https://hnayzdf.github.io/SwitchCheats-Graphics-CN/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
+https://raw.githubusercontent.com/HNAYZDF/SwitchCheats-Graphics-CN/main/atmosphere/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
+https://cdn.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Graphics-CN@main/atmosphere/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
+https://fastly.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Graphics-CN@main/atmosphere/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
+https://gcore.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Graphics-CN@main/atmosphere/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
+https://hnayzdf.github.io/SwitchCheats-Graphics-CN/atmosphere/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
 
 目录索引:
 https://cdn.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Graphics-CN@main/catalog.json

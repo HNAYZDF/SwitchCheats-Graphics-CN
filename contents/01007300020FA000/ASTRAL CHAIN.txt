@@ -1,9 +1,0 @@
-60 帧需要补丁。你可以在这里得到它；通过 MrComputerRevo
-https://gbatemp.net/threads/astral-chain-rom-hacking-bible.547050/post-8777070
-
-如何正确应用决议金手指更改；
-1.) 与 Sonic Colors 情况相同，但这次仅适用于掌机模式。只需从底座模式切换到掌机模式即可生效，或使用 reverse-nx-rt 将模式从底座切换为掌机，后者更方便。
-
-
-金手指代码强制过场动画的帧率为 30。这是我能想到的仅方式来修复过场动画的加速问题。
-作者：Hazerou v1.01

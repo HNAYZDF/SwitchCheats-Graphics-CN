@@ -4,13 +4,13 @@ Switch 中文金手指镜像仓库：**画质金手指**，共 **4012** 个金�
 
 ## 内存卡目录
 
-- 仓库结构：`contents/<TID>/cheats/<BID>.txt`
+- 仓库结构：`atmosphere/contents/<TID>/cheats/<BID>.txt`
 - 对应内存卡路径：`atmosphere/contents/<TID>/cheats/<BID>.txt`
-- 仓库里的 contents 对应内存卡的 atmosphere/contents，请将 contents 放到 atmosphere 目录下（最终为 atmosphere/contents/<TID>/cheats/<BID>.txt）。
+- 仓库已带 atmosphere 根目录，直接将 atmosphere 合并到内存卡根目录即可。
 
 ## 直接调用地址
 
-把 `<path>` 替换为 `contents/<TID>/cheats/<BID>.txt`：
+把 `<path>` 替换为 `atmosphere/contents/<TID>/cheats/<BID>.txt`：
 
 - GitHub 原地址：`https://raw.githubusercontent.com/HNAYZDF/SwitchCheats-Graphics-CN/main/<path>`
 - jsDelivr 国内加速（推荐）：`https://cdn.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Graphics-CN@main/<path>`
@@ -18,13 +18,13 @@ Switch 中文金手指镜像仓库：**画质金手指**，共 **4012** 个金�
 - jsDelivr 备用线路 2：`https://gcore.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Graphics-CN@main/<path>`
 - GitHub Pages：`https://hnayzdf.github.io/SwitchCheats-Graphics-CN/<path>`
 
-示例（`contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt`）：
+示例（`atmosphere/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt`）：
 
-- GitHub Raw：https://raw.githubusercontent.com/HNAYZDF/SwitchCheats-Graphics-CN/main/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
-- jsDelivr 国内加速：https://cdn.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Graphics-CN@main/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
-- jsDelivr 备用线路 1：https://fastly.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Graphics-CN@main/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
-- jsDelivr 备用线路 2：https://gcore.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Graphics-CN@main/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
-- GitHub Pages：https://hnayzdf.github.io/SwitchCheats-Graphics-CN/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
+- GitHub Raw：https://raw.githubusercontent.com/HNAYZDF/SwitchCheats-Graphics-CN/main/atmosphere/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
+- jsDelivr 国内加速：https://cdn.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Graphics-CN@main/atmosphere/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
+- jsDelivr 备用线路 1：https://fastly.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Graphics-CN@main/atmosphere/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
+- jsDelivr 备用线路 2：https://gcore.jsdelivr.net/gh/HNAYZDF/SwitchCheats-Graphics-CN@main/atmosphere/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
+- GitHub Pages：https://hnayzdf.github.io/SwitchCheats-Graphics-CN/atmosphere/contents/0100000000010000/cheats/3CA12DFAAF9C82DA.txt
 
 ## 索引文件
 

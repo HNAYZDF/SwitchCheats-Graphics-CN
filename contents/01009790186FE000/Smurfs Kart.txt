@@ -1,9 +1,0 @@
-作者：retole, updated by sds
-需要OC：CPU 1224+； GPU 691+；内存1600+
-
-文本文件中包含：
-整体分辨率金手指从 [360p] 到 [1080p]
-关于 ReverseNX：您可以将解析代码与 Dock 模式结合使用，以获得更好的细节和/或更好的性能。 
-一些比较可以在这里看到：
-https://screenshotcomparison.com/comparison/29864 — 底座模式
-https://screenshotcomparison.com/comparison/29865 — 掌机模式

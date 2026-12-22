@@ -1,5 +1,0 @@
-作者：Hazerou
-
-- 即使在掌机模式最高超频下，只要无法维持 60 帧，帧率就会直接掉到 30 帧（不要与掌机模式频率混淆）。
-
-https://www.youtube.com/watch?v=kI6vBK8UQaI

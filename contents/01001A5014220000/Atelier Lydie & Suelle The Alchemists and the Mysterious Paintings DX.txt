@@ -1,3 +1,0 @@
-作者：retole
-
-需要OC：GPU 768+； CPU 1326+

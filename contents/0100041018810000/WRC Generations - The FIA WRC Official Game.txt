@@ -1,2 +1,0 @@
-作者：sds
-游戏 RomFS 中 settings.cfg 的附加设置

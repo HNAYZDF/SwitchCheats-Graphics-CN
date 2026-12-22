@@ -1,5 +1,0 @@
-60 帧通过断开连接
-https://youtube.com/user/TheDesconection
-
-RRS 金手指 by Hazerou
-1.) RRS 金手指将禁用动态分辨率，但当使用低于掌机模式 720p 或低于底座 1080p 的分辨率时，分辨率仍然会闪烁，但如果您没有站着不动，您不会注意到它。

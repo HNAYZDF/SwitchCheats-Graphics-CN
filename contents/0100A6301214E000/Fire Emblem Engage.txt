@@ -1,6 +1,0 @@
-作者：Jason v0
-作者：Silverdesu v1.1
-V1.1 分辨率金手指 by Hazerou
-v1.2 分辨率为 sds 的金手指，systemdev 的非加速 60 帧 - 注意：必须激活非加速 60 帧代码开启启动才能使 60 帧发挥作用
-v2 分辨率金手指 by Hazerou+备用 3D 分辨率金手指 by masagrator
-https://gbatemp.net/threads/fire-emblem-engage-60-fps-mod-no-speedup.626519/#post-10080203

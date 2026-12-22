@@ -1,3 +1,0 @@
-作者：MasaGratoR
-60 帧存在一些导致软锁的问题，这些问题出现在第 7 阶段和第 20 阶段，也可能出现在游戏的其他地方。要继续进行，请改回 30 帧。
-基于theboy181制作的开启 exefs mod：https://linktr.ee/theboy181

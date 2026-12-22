@@ -1,5 +1,0 @@
-作者：Hazerou, retole
-
-需要接近 MAX OC
-
-在房间/地下城内时，帧率更高。

@@ -1,2 +1,0 @@
-作者：masagrator
-启用“启用 TAAU”后启用“禁用 TAAU”会导致崩溃。
